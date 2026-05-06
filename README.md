@@ -1,2 +1,2 @@
-# rock-paper-scissors-game
-A simple Rock Paper Scissors game built in Python
+# My Simple Python Projects
+Simple projects built in Python
